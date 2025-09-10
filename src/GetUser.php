@@ -43,6 +43,7 @@ class GetUser
         $userInfo['phone']                       = $user->TELEPHONE;
         $userInfo['file_user_id']                = $user->file_user_id;
         $userInfo['id']                          = $user->id;
+        $userInfo['user_type']                   = $user->user_type;
         $userInfo['sys_user_id']                 = $user->SYS_USER_ID;
         $userInfo['source']                      = $user->USER_SOURCE;
         $userInfo['is_distribution']             = $user->is_distribution;
